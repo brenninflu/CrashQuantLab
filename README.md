@@ -1,65 +1,66 @@
 # 🚀 CrashQuantLab
 
-O CrashQuantLab é um projeto desenvolvido com o objetivo de explorar, analisar e estruturar dados em tempo real de jogos do tipo "crash", utilizando automação, captura de dados (OCR) e lógica analítica.
+CrashQuantLab is a project developed to explore, analyze, and structure real-time data from crash-style games, using automation, data capture (OCR), and analytical logic.
 
-Mais do que apenas um software funcional, este projeto representa minha abordagem prática para resolver problemas complexos utilizando tecnologia moderna — especialmente inteligência artificial aplicada ao desenvolvimento.
+More than just a functional application, this project represents my practical approach to solving complex problems using modern technology — especially artificial intelligence applied to software development.
 
-## 🧠 Motivação
+## 🧠 Motivation
 
-Este projeto nasceu da necessidade de criar um sistema capaz de:
+This project was born from the need to build a system capable of:
 
-- Capturar dados dinâmicos em tempo real com precisão
-- Estruturar e armazenar informações relevantes
-- Identificar padrões e inconsistências nos dados coletados
-- Melhorar continuamente através de ajustes e validações
+- Accurately capturing dynamic real-time data  
+- Structuring and storing relevant information  
+- Identifying patterns and inconsistencies in collected data  
+- Continuously improving through validation and iteration  
 
-Durante o desenvolvimento, enfrentei desafios reais como:
-- Leitura imprecisa de dados via OCR
-- Registros inconsistentes (valores fantasmas)
-- Sincronização entre captura e armazenamento
+During development, I faced real-world challenges such as:
 
-Cada um desses problemas foi tratado como uma oportunidade de engenharia.
+- Inaccurate data extraction via OCR  
+- Inconsistent records (phantom values)  
+- Synchronization issues between capture and storage  
 
-## ⚙️ Tecnologias Utilizadas
+Each of these challenges was treated as an engineering opportunity.
 
-- C# (.NET)
-- WPF (Interface Desktop)
-- OCR (leitura de tela)
-- Estrutura de dados para histórico de eventos
-- Integração com lógica baseada em IA para validação e melhoria contínua
+## ⚙️ Technologies Used
 
-## 🤖 Uso de Inteligência Artificial
+- C# (.NET)  
+- WPF (Desktop Interface)  
+- OCR (screen data capture)  
+- Event history data structures  
+- AI-assisted logic for validation and continuous improvement  
 
-Um dos pilares do projeto foi o uso estratégico de ferramentas de IA para:
+## 🤖 Use of Artificial Intelligence
 
-- Acelerar o desenvolvimento
-- Auxiliar na resolução de bugs complexos
-- Refinar lógica e arquitetura
-- Simular abordagens avançadas de análise de dados
+A core pillar of this project was the strategic use of AI tools to:
 
-Mais do que apenas programar, foquei em **saber utilizar IA como uma ferramenta de engenharia**, algo cada vez mais essencial no cenário atual.
+- Accelerate development  
+- Assist in solving complex bugs  
+- Refine logic and architecture  
+- Simulate advanced data analysis approaches  
 
-## 📈 Mentalidade de Desenvolvimento
+More than just coding, I focused on **leveraging AI as an engineering tool**, which is increasingly essential in modern development.
 
-Este projeto não foi construído com o objetivo de ser perfeito, mas sim de evoluir constantemente.
+## 📈 Development Mindset
 
-Demonstra minha capacidade de:
+This project was not built to be perfect, but to continuously evolve.
 
-- Aprender rapidamente
-- Resolver problemas práticos
-- Iterar soluções com base em testes reais
-- Utilizar ferramentas modernas de forma eficiente
+It demonstrates my ability to:
 
-## 🚧 Status do Projeto
+- Learn quickly  
+- Solve practical problems  
+- Iterate solutions based on real testing  
+- Efficiently use modern development tools  
 
-Em desenvolvimento contínuo — melhorias estão sendo implementadas constantemente, principalmente na precisão da captura de dados e confiabilidade do sistema.
+## 🚧 Project Status
 
-## 📌 Considerações Finais
+Ongoing development — improvements are continuously being implemented, especially in data capture accuracy and system reliability.
 
-O CrashQuantLab representa não apenas minhas habilidades atuais, mas principalmente minha capacidade de evolução como desenvolvedor.
+## 📌 Final Considerations
 
-Mesmo não sendo o mais experiente, tenho como diferencial:
+CrashQuantLab represents not only my current technical skills, but also my ability to grow as a developer.
 
-- Forte capacidade de adaptação
-- Mentalidade orientada a solução
-- Uso avançado de inteligência artificial como aliada no desenvolvimento
+Even though I may not be the most experienced, my key strengths include:
+
+- Strong adaptability  
+- Solution-oriented mindset  
+- Advanced use of artificial intelligence as a development ally  
