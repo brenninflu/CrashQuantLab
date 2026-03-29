@@ -1,0 +1,3901 @@
+[
+  {
+    "Time": "2026-03-27T09:38:40.1462085-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:38:40.8103172-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:38:41.4861041-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:38:42.1119557-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:38:42.7558702-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:38:43.1377606-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:38:43.5620511-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:38:43.9834086-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:38:44.4006527-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:38:44.8126802-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:38:45.2089992-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:38:45.7150445-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:38:46.0837793-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:38:46.4836367-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:38:46.8910378-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:38:47.2630937-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:38:47.642481-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:38:48.0517812-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:38:48.4256493-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:38:48.8013961-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:38:49.2196764-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:38:49.5842808-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:38:49.9828445-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:38:50.3884753-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:38:50.7766702-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:38:51.1586758-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:38:51.5460744-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:38:51.9590932-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:38:52.3253075-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:38:52.7163628-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:38:53.1267829-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:38:53.4953871-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:38:53.8687508-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:38:54.2576045-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:38:54.6582544-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:38:55.0384006-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:38:55.4265598-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:38:55.8209357-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:38:56.2011592-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:38:56.5800388-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:38:56.9419601-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:38:57.3081954-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:38:57.7088962-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:38:58.107175-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:38:58.50249-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:38:58.8548618-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:38:59.2249795-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:38:59.5998502-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:38:59.9905749-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:00.3553039-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:00.7346401-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:01.1250106-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:01.5073409-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:01.9008744-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:02.2729555-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:02.6679048-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:03.0694795-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:03.4392696-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:03.8106295-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:04.2278884-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:04.6103292-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:04.9922717-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:05.3989325-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:05.7866027-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:06.1692844-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:06.571551-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:06.957656-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:07.3343237-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:07.7185588-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:08.0948476-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:08.4539102-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:08.8150842-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:09.1719403-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:09.5416356-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:09.9323168-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:10.3077902-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:10.7078669-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:11.0642454-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:11.443883-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:11.8252795-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:12.2307364-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:12.5952915-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:12.9542162-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:13.3354925-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:13.7460629-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:14.1306986-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:14.5330271-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:14.9086363-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:15.2739523-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:15.6717177-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:16.0555116-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:16.4255368-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:16.800341-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:17.1804346-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:17.5609758-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:17.9341616-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:18.3083053-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:18.6765727-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:19.0469455-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:19.4275605-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:19.812622-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:20.1975495-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:20.5897454-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:20.9736483-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:21.3730532-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:21.7430149-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:22.1047881-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:22.4837421-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:22.8562356-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:23.223643-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:23.5983222-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:24.0255887-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:24.4057797-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:24.8037833-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:25.2285173-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:25.6239215-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:26.0509964-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:26.4346891-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:26.8217843-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:27.215965-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:27.5913495-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:27.9738444-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:28.3488534-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:28.7441196-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:29.1247738-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:29.5190514-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:29.8955556-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:30.2920559-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:30.6822682-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:31.041058-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:31.4054634-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:31.7866406-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:32.159206-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:32.5411727-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:32.9148339-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:33.2893752-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:33.6755506-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:34.048883-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:34.42279-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:34.7914999-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:35.1809387-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:35.5593475-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:35.9255656-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:36.3069827-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:36.6940914-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:37.0578364-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:37.4491344-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:37.8508934-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:38.2618183-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:38.6777731-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:39.0888829-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:39.6841466-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:40.3245896-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:40.927134-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:41.5518256-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:42.1784809-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:42.8048579-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:43.4792095-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:44.0424569-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:44.6626061-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:45.2154926-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:45.7510913-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:46.3305141-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:46.8227459-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:47.3513146-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:47.8487873-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:48.3781616-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:48.9386246-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:49.5004384-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:49.9907474-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:50.5067461-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:51.0262677-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:51.518931-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:52.0441804-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:52.5381909-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:53.0585834-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:53.6298549-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:54.1356433-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:54.6392816-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:55.1318837-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:55.722342-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:56.3044047-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:56.8711757-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:57.390858-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:57.8828977-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:58.3904956-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:58.8224961-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:59.2433959-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:39:59.6682805-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:40:00.0999564-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:40:00.5145438-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:40:00.9431347-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:40:01.3619772-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:40:01.7759184-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:40:02.1850011-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:40:02.6351567-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:40:03.1724389-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:40:03.7287455-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:40:04.8130127-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:40:05.9288305-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:40:07.1700737-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:40:08.2027344-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:40:09.2892284-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:40:10.3361555-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:40:32.0923014-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:40:33.034535-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:40:33.9569907-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:40:34.874197-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:40:35.7782878-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:40:36.6635882-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:40:37.5093329-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:40:38.3528457-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:40:39.2185568-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:40:40.0462957-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:40:40.8886114-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:40:41.7142145-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:40:42.5558127-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:40:43.3826987-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:40:44.2214887-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:40:45.058904-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:40:45.8954688-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:40:46.7393336-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:40:47.5999577-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:40:48.5081118-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:40:49.3874922-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:40:50.2163268-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:40:51.0643581-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:40:51.8992287-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:40:52.7263935-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:40:53.5508099-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:40:54.4007396-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:40:55.2341105-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:40:56.0828509-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:40:56.9234144-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:40:57.7694329-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:40:58.6913357-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:40:59.5722508-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:00.4027401-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:01.2120992-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:02.0367924-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:02.8752658-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:03.7201253-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:04.5726378-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:05.3853341-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:06.2444029-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:07.0606099-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:07.9066107-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:08.7469442-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:09.5631776-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:10.4026619-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:11.2075023-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:12.0389093-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:12.8847107-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:13.7658164-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:14.6373383-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:15.4934092-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:16.3544831-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:17.0830453-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:17.6462774-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:18.230796-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:18.8828699-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:19.6233887-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:20.490774-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:21.3487024-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:22.2015173-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:23.0462751-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:23.8966901-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:24.80317-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:25.8269297-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:26.4261243-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:26.8961357-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:27.368919-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:27.8559875-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:28.3257052-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:28.8821526-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:29.3940906-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:29.9417192-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:30.3496857-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:30.7866429-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:31.2294623-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:31.676002-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:32.0943686-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:32.5086028-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:32.9343485-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:33.3261946-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:33.7559514-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:34.228877-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:34.7419255-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:35.221577-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:35.7298141-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:36.2319242-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:36.7139772-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:37.1676433-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:37.6664895-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:38.1959143-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:38.6826113-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:39.1400854-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:39.5735042-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:39.9944727-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:40.3994322-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:40.8302727-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:41.2326976-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:41.632578-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:42.0597086-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:42.4497497-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:42.8821132-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:43.3656705-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:43.8410109-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:44.3069347-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:44.7552945-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:45.193227-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:45.6326704-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:46.0671248-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:46.474366-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:46.9250234-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:47.3512262-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:47.7846312-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:48.2672224-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:48.6813166-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:49.1437761-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:49.6021277-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:50.0390467-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:50.4728403-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:50.9169502-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:51.3866919-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:51.8462166-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:52.26877-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:52.7042605-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:53.1386822-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:53.5792497-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:54.0442472-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:54.481029-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:54.9398155-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:55.3546747-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:55.7898027-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:56.2643454-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:56.7349902-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:57.1767726-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:57.651312-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:58.1634796-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:58.6246029-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:59.0792508-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:41:59.6282602-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:00.1195409-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:00.6078399-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:01.2215178-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:01.6631433-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:02.081554-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:02.4704765-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:02.8568686-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:03.2252205-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:03.6064393-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:03.9735073-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:04.3452895-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:04.683059-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:05.0401735-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:05.4014365-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:05.7911208-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:06.1797867-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:06.5719332-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:07.0466687-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:07.5480791-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:08.2584221-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:08.7329885-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:09.1882652-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:09.6726062-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:10.1481503-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:10.6048526-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:11.0909644-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:11.5976972-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:12.1093975-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:12.6310458-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:13.1664925-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:13.6104036-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:14.0365038-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:14.6245797-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:15.0826278-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:15.5753442-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:16.0702925-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:16.5916486-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:17.1004761-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:17.6025876-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:18.1187197-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:18.5990439-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:19.1037332-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:19.6352521-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:20.1241549-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:20.5990242-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:21.0758698-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:21.5503628-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:22.0635359-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:22.5484601-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:23.0527354-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:23.5489211-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:24.062785-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:24.6099208-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:25.1380517-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:25.7262453-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:26.2373354-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:26.6519208-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:27.0187107-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:27.445548-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:27.7938396-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:28.1489241-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:28.5073921-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:28.8281583-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:29.1756672-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:29.6380026-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:30.0015245-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:30.33764-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:30.6962491-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:31.0553567-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:31.4081342-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:31.7311351-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:32.0680379-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:32.4156357-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:32.7449118-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:33.0989029-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:33.4445149-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:33.788205-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:34.1759889-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:34.5405438-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:34.9256254-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:35.2881608-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:35.6736569-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:36.047527-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:36.399289-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:36.7547378-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:37.1522841-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:37.5401954-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:37.9097347-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:38.319165-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:38.7124238-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:39.1580606-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:39.5375193-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:39.9196254-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:40.2848844-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:40.6635455-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:41.1193313-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:41.4913972-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:41.8808593-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:42.284312-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:42.6702207-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:43.050781-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:43.5152851-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:43.8913689-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:44.5034093-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:44.9647526-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:45.4324383-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:45.8923944-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:46.3694633-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:46.8240778-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:47.2920381-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:47.7383008-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:48.2021445-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:48.6088013-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:49.046408-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:49.5074798-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:49.972028-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:50.4486172-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:50.8831239-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:51.3277133-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:51.7627268-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:52.2425286-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:52.6855752-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:53.1146793-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:53.6139254-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:54.0645058-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:54.488382-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:54.9499978-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:55.4144678-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:55.8582999-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:56.2948787-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:56.7440493-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:57.2051499-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:57.624773-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:58.0645217-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:58.4841179-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:58.9326106-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:59.3850817-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:42:59.8108336-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:00.2688111-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:00.7204064-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:01.1444619-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:01.562005-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:01.9906529-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:02.4503107-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:02.8627683-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:03.2844498-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:03.7083055-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:04.1445089-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:04.6036215-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:05.0256295-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:05.4618413-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:05.9027757-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:06.3336427-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:06.7794123-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:07.2183467-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:07.6469633-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:08.0765551-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:08.5380222-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:08.9616268-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:09.4087632-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:09.8842133-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:10.319158-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:10.8050536-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:11.2444581-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:11.6759774-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:12.1426151-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:12.577065-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:13.0346235-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:13.4677369-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:13.8937903-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:14.3125538-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:14.7388189-03:00",
+    "Predicted": 2,
+    "Real": 0,
+    "Error": 2,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:15.1944745-03:00",
+    "Predicted": 2,
+    "Real": 10.37,
+    "Error": 8.37,
+    "Hit": true
+  },
+  {
+    "Time": "2026-03-27T09:43:15.6249642-03:00",
+    "Predicted": 2,
+    "Real": 1.45,
+    "Error": 0.55,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:16.0602858-03:00",
+    "Predicted": 2,
+    "Real": 1.01,
+    "Error": 0.99,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:16.5053697-03:00",
+    "Predicted": 2,
+    "Real": 1.58,
+    "Error": 0.41999999999999993,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:16.9432744-03:00",
+    "Predicted": 2,
+    "Real": 5.75,
+    "Error": 3.75,
+    "Hit": true
+  },
+  {
+    "Time": "2026-03-27T09:43:17.3860676-03:00",
+    "Predicted": 2,
+    "Real": 11.59,
+    "Error": 9.59,
+    "Hit": true
+  },
+  {
+    "Time": "2026-03-27T09:43:17.9866064-03:00",
+    "Predicted": 2,
+    "Real": 1.85,
+    "Error": 0.1499999999999999,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:18.4500383-03:00",
+    "Predicted": 2,
+    "Real": 1,
+    "Error": 1,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:18.8867139-03:00",
+    "Predicted": 2,
+    "Real": 2.08,
+    "Error": 0.08000000000000007,
+    "Hit": true
+  },
+  {
+    "Time": "2026-03-27T09:43:19.3123699-03:00",
+    "Predicted": 2,
+    "Real": 4.89,
+    "Error": 2.8899999999999997,
+    "Hit": true
+  },
+  {
+    "Time": "2026-03-27T09:43:19.7475291-03:00",
+    "Predicted": 2,
+    "Real": 1.01,
+    "Error": 0.99,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:20.204293-03:00",
+    "Predicted": 2,
+    "Real": 1.06,
+    "Error": 0.94,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:20.7122857-03:00",
+    "Predicted": 2,
+    "Real": 1.05,
+    "Error": 0.95,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:21.1766791-03:00",
+    "Predicted": 2,
+    "Real": 31,
+    "Error": 29,
+    "Hit": true
+  },
+  {
+    "Time": "2026-03-27T09:43:21.4402615-03:00",
+    "Predicted": 2,
+    "Real": 1.11,
+    "Error": 0.8899999999999999,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:21.8650167-03:00",
+    "Predicted": 2,
+    "Real": 3.76,
+    "Error": 1.7599999999999998,
+    "Hit": true
+  },
+  {
+    "Time": "2026-03-27T09:43:22.324019-03:00",
+    "Predicted": 2,
+    "Real": 1.45,
+    "Error": 0.55,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:22.7729144-03:00",
+    "Predicted": 2,
+    "Real": 1,
+    "Error": 1,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:23.2362541-03:00",
+    "Predicted": 2,
+    "Real": 21.71,
+    "Error": 19.71,
+    "Hit": true
+  },
+  {
+    "Time": "2026-03-27T09:43:23.6497334-03:00",
+    "Predicted": 2,
+    "Real": 1.1,
+    "Error": 0.8999999999999999,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:24.1613674-03:00",
+    "Predicted": 2,
+    "Real": 9.74,
+    "Error": 7.74,
+    "Hit": true
+  },
+  {
+    "Time": "2026-03-27T09:43:24.6065585-03:00",
+    "Predicted": 2,
+    "Real": 6,
+    "Error": 4,
+    "Hit": true
+  },
+  {
+    "Time": "2026-03-27T09:43:25.0767301-03:00",
+    "Predicted": 2,
+    "Real": 1.6,
+    "Error": 0.3999999999999999,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:25.5261811-03:00",
+    "Predicted": 2,
+    "Real": 10.25,
+    "Error": 8.25,
+    "Hit": true
+  },
+  {
+    "Time": "2026-03-27T09:43:25.9963263-03:00",
+    "Predicted": 2,
+    "Real": 1.3,
+    "Error": 0.7,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:26.4292849-03:00",
+    "Predicted": 2,
+    "Real": 1.15,
+    "Error": 0.8500000000000001,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:26.9430206-03:00",
+    "Predicted": 2,
+    "Real": 1,
+    "Error": 1,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:27.5709817-03:00",
+    "Predicted": 2,
+    "Real": 1.42,
+    "Error": 0.5800000000000001,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:28.2766381-03:00",
+    "Predicted": 2,
+    "Real": 6.25,
+    "Error": 4.25,
+    "Hit": true
+  },
+  {
+    "Time": "2026-03-27T09:43:28.921474-03:00",
+    "Predicted": 2,
+    "Real": 2.26,
+    "Error": 0.2599999999999998,
+    "Hit": true
+  },
+  {
+    "Time": "2026-03-27T09:43:29.4791854-03:00",
+    "Predicted": 2,
+    "Real": 2.96,
+    "Error": 0.96,
+    "Hit": true
+  },
+  {
+    "Time": "2026-03-27T09:43:29.9781338-03:00",
+    "Predicted": 2,
+    "Real": 1.1,
+    "Error": 0.8999999999999999,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:30.3946581-03:00",
+    "Predicted": 2,
+    "Real": 73.73,
+    "Error": 71.73,
+    "Hit": true
+  },
+  {
+    "Time": "2026-03-27T09:43:30.7999224-03:00",
+    "Predicted": 2,
+    "Real": 1.35,
+    "Error": 0.6499999999999999,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:31.2469443-03:00",
+    "Predicted": 2,
+    "Real": 1.9,
+    "Error": 0.10000000000000009,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:31.6842287-03:00",
+    "Predicted": 2,
+    "Real": 1.23,
+    "Error": 0.77,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:32.1467267-03:00",
+    "Predicted": 2,
+    "Real": 1.14,
+    "Error": 0.8600000000000001,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:32.7451655-03:00",
+    "Predicted": 2,
+    "Real": 1.12,
+    "Error": 0.8799999999999999,
+    "Hit": false
+  },
+  {
+    "Time": "2026-03-27T09:43:33.3973163-03:00",
+    "Predicted": 2,
+    "Real": 2.45,
+    "Error": 0.4500000000000002,
+    "Hit": true
+  },
+  {
+    "Time": "2026-03-27T09:43:34.7109938-03:00",
+    "Predicted": 2,
+    "Real": 10.55,
+    "Error": 8.55,
+    "Hit": true
+  },
+  {
+    "Time": "2026-03-27T09:45:29.4297011-03:00",
+    "Predicted": 3.82,
+    "Real": 21,
+    "Error": 17.18,
+    "Hit": true
+  },
+  {
+    "Time": "2026-03-27T11:36:34.6070698-03:00",
+    "Predicted": 7.22,
+    "Real": 1.06,
+    "Error": 6.16,
+    "Hit": false
+  }
+]

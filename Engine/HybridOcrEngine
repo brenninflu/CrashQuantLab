@@ -1,0 +1,36 @@
+using OpenCvSharp;
+using System.Collections.Generic;
+
+namespace CrashQuantLab.Engine;
+
+public class HybridOcrEngine
+{
+    private TemplateMatcher _matcher = new();
+
+    public string ReadNumber(Mat img)
+    {
+        var segmented = ColorSegment(img);
+
+        var templateResult = _matcher.Read(segmented);
+
+        if (!string.IsNullOrWhiteSpace(templateResult))
+            return templateResult;
+
+        return "";
+    }
+
+    private Mat ColorSegment(Mat src)
+    {
+        Mat hsv = new();
+        Cv2.CvtColor(src, hsv, ColorConversionCodes.BGR2HSV);
+
+        Scalar lower = new Scalar(0, 0, 200);
+        Scalar upper = new Scalar(180, 40, 255);
+
+        Mat mask = new();
+
+        Cv2.InRange(hsv, lower, upper, mask);
+
+        return mask;
+    }
+}

@@ -1,0 +1,221 @@
+<Window x:Class="CrashQuantLab.SettingsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Configurações"
+        Height="700" Width="900"
+        Background="#0f172a"
+		Icon="Icon.ico">
+    <Window.Resources>
+        <Style TargetType="{x:Type ToolTip}">
+            <Setter Property="Background" Value="#1e293b"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="BorderBrush" Value="#334155"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="Padding" Value="10"/>
+            <Setter Property="FontSize" Value="13"/>
+            <Setter Property="MaxWidth" Value="420"/>
+        </Style>
+    </Window.Resources>
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <DockPanel Grid.Row="0" Margin="0,0,0,10">
+            <TextBlock Text="⚙ Configurações" Foreground="White" FontSize="20" FontWeight="Bold" DockPanel.Dock="Left"/>
+            <StackPanel Orientation="Horizontal" DockPanel.Dock="Right" HorizontalAlignment="Right">
+                <TextBlock x:Name="SaveStatusText" Foreground="#a7f3d0" VerticalAlignment="Center" Margin="0,0,10,0"/>
+                <Button Content="Salvar"
+                        Width="110"
+                        Background="#d1d5db"
+                        Foreground="Black"
+                        FontWeight="Bold"
+                        Click="Save_Click"
+                        ToolTip="Salva as configurações atuais no arquivo. As mudanças continuam valendo em tempo real."/>
+            </StackPanel>
+        </DockPanel>
+
+        <TabControl Grid.Row="1" Background="#0f172a" Foreground="White">
+            <TabItem Header="Crash Detector">
+                <Grid Margin="10">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="2*"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <StackPanel Grid.Column="0">
+                        <GroupBox Header="Parâmetros" Foreground="White">
+                            <StackPanel Margin="10">
+                                <TextBlock Text="Ink mínimo (laranja)" Foreground="White"
+                                           ToolTip="Define a quantidade mínima de pixels laranja detectados para considerar um valor de crash válido. Valores mais baixos aumentam sensibilidade, mas podem gerar leituras falsas (fantasmas)."/>
+                                <DockPanel LastChildFill="True">
+                                    <TextBlock x:Name="CrashInkMinValue" Width="90" TextAlignment="Right" Foreground="White" Margin="10,0,0,0" DockPanel.Dock="Right"
+                                               ToolTip="Valor atual do Ink mínimo (laranja)."/>
+                                    <Slider x:Name="CrashInkMinSlider" Minimum="0" Maximum="10000" ValueChanged="CrashInkMinSlider_ValueChanged" MinWidth="420"
+                                            SmallChange="1" LargeChange="10" IsMoveToPointEnabled="True"
+                                            ToolTip="Ink mínimo: aumenta/diminui a sensibilidade do filtro laranja. Se estiver perdendo crash real, reduza um pouco. Se estiver pegando logo/banner, aumente."/>
+                                </DockPanel>
+
+                                <TextBlock Text="Ink máximo (laranja)" Foreground="White" Margin="0,10,0,0"
+                                           ToolTip="Define um limite máximo de pixels laranja. Útil para evitar leitura de áreas grandes (logos/banners). Valores menores tornam o filtro mais rígido."/>
+                                <DockPanel LastChildFill="True">
+                                    <TextBlock x:Name="CrashInkMaxValue" Width="90" TextAlignment="Right" Foreground="White" Margin="10,0,0,0" DockPanel.Dock="Right"
+                                               ToolTip="Valor atual do Ink máximo (laranja)."/>
+                                    <Slider x:Name="CrashInkMaxSlider" Minimum="50" Maximum="20000" ValueChanged="CrashInkMaxSlider_ValueChanged" MinWidth="420"
+                                            SmallChange="50" LargeChange="500" IsMoveToPointEnabled="True"
+                                            ToolTip="Ink máximo: define a quantidade máxima de pixels laranja que ainda é considerada 'dígitos de crash'. Acima disso é ignorado (provável banner/logo)."/>
+                                </DockPanel>
+                                <TextBlock Text="Delta de estabilidade (±)" Foreground="White" Margin="0,10,0,0"
+                                           ToolTip="Controla a variação máxima permitida entre frames para considerar o valor estável. Menor = mais preciso, mas pode ignorar leituras válidas. Maior = mais tolerante, mas pode aceitar ruído."/>
+                                <DockPanel LastChildFill="True">
+                                    <TextBlock x:Name="CrashDeltaValue" Width="90" TextAlignment="Right" Foreground="White" Margin="10,0,0,0" DockPanel.Dock="Right"
+                                               ToolTip="Valor atual do delta de estabilidade (±)."/>
+                                    <Slider x:Name="CrashDeltaSlider" Minimum="0.01" Maximum="0.20" ValueChanged="CrashDeltaSlider_ValueChanged" MinWidth="420"
+                                            SmallChange="0.001" LargeChange="0.01" IsMoveToPointEnabled="True"
+                                            ToolTip="Delta de estabilidade: define o quanto o crash pode variar (±) para ainda contar como o mesmo valor."/>
+                                </DockPanel>
+
+                                <TextBlock Text="Frames estáveis" Foreground="White" Margin="0,10,0,0"
+                                           ToolTip="Quantidade de frames consecutivos necessários para validar um crash (1 a 12). Quanto maior, mais seguro; quanto menor, mais rápido porém com mais risco de falso positivo."/>
+                                <DockPanel LastChildFill="True">
+                                    <TextBlock x:Name="CrashStableValue" Width="90" TextAlignment="Right" Foreground="White" Margin="10,0,0,0" DockPanel.Dock="Right"
+                                               ToolTip="Valor atual de frames estáveis."/>
+                                    <Slider x:Name="CrashStableSlider" Minimum="1" Maximum="12" IsSnapToTickEnabled="True" TickFrequency="1" ValueChanged="CrashStableSlider_ValueChanged" MinWidth="420"
+                                            SmallChange="1" LargeChange="1" IsMoveToPointEnabled="True"
+                                            ToolTip="Frames estáveis: confirmações necessárias para salvar o crash no histórico."/>
+                                </DockPanel>
+
+                                <TextBlock Text="Frames estáveis (forte)" Foreground="White" Margin="0,10,0,0"
+                                           ToolTip="Quantidade de frames usados quando existe um sinal forte de fim de rodada (ex.: reset visual ou áudio) (1 a 12). Geralmente pode ser menor para não perder o crash."/>
+                                <DockPanel LastChildFill="True">
+                                    <TextBlock x:Name="CrashStableStrongValue" Width="90" TextAlignment="Right" Foreground="White" Margin="10,0,0,0" DockPanel.Dock="Right"
+                                               ToolTip="Valor atual de frames estáveis (forte)."/>
+                                    <Slider x:Name="CrashStableStrongSlider" Minimum="1" Maximum="12" IsSnapToTickEnabled="True" TickFrequency="1" ValueChanged="CrashStableStrongSlider_ValueChanged" MinWidth="420"
+                                            SmallChange="1" LargeChange="1" IsMoveToPointEnabled="True"
+                                            ToolTip="Frames estáveis (forte): usado quando o sistema já tem contexto de fim de rodada e precisa apenas confirmar rapidamente."/>
+                                </DockPanel>
+
+                                <TextBlock Text="Cooldown (s)" Foreground="White" Margin="0,10,0,0"
+                                           ToolTip="Tempo mínimo entre registros de crash. Evita duplicação no histórico quando o OCR repete o mesmo valor por alguns frames."/>
+                                <DockPanel LastChildFill="True">
+                                    <TextBlock x:Name="CrashCooldownValue" Width="90" TextAlignment="Right" Foreground="White" Margin="10,0,0,0" DockPanel.Dock="Right"
+                                               ToolTip="Valor atual do cooldown em segundos."/>
+                                    <Slider x:Name="CrashCooldownSlider" Minimum="0.2" Maximum="5" ValueChanged="CrashCooldownSlider_ValueChanged" MinWidth="420"
+                                            SmallChange="0.1" LargeChange="0.5" IsMoveToPointEnabled="True"
+                                            ToolTip="Cooldown: se estiver perdendo crashes muito rápidos, reduza; se estiver duplicando registros, aumente."/>
+                                </DockPanel>
+
+                                <TextBlock Text="Delta subida (anti-fantasma)" Foreground="White" Margin="0,10,0,0"
+                                           ToolTip="Controla o quanto o multiplicador pode subir entre frames antes de considerar que ainda está 'subindo' e ignorar laranja da UI. Ajuda a evitar crash fantasma."/>
+                                <DockPanel LastChildFill="True">
+                                    <TextBlock x:Name="CrashRisingDeltaValue" Width="90" TextAlignment="Right" Foreground="White" Margin="10,0,0,0" DockPanel.Dock="Right"
+                                               ToolTip="Valor atual do delta de subida (anti-fantasma)."/>
+                                    <Slider x:Name="CrashRisingDeltaSlider" Minimum="0.02" Maximum="0.50" ValueChanged="CrashRisingDeltaSlider_ValueChanged" MinWidth="420"
+                                            SmallChange="0.01" LargeChange="0.05" IsMoveToPointEnabled="True"
+                                            ToolTip="Delta subida: maior = mais tolerância e menos falsos crashes durante subida; menor = detecta mais cedo, mas pode aceitar ruído."/>
+                                </DockPanel>
+
+                                <StackPanel Orientation="Horizontal" Margin="0,12,0,0" HorizontalAlignment="Right">
+                                    <Button Content="Resetar"
+                                            Click="CrashReset_Click"
+                                            Background="#d1d5db"
+                                            Foreground="Black"
+                                            FontWeight="Bold"
+                                            Width="100"
+                                            ToolTip="Restaura os valores padrão do módulo Crash Detector e sobrescreve as configurações salvas."/>
+                                </StackPanel>
+                            </StackPanel>
+                        </GroupBox>
+                    </StackPanel>
+
+                    <GroupBox Grid.Column="1" Header="Ao Vivo" Foreground="White">
+                        <StackPanel Margin="10">
+                            <TextBlock x:Name="CrashLiveText" Foreground="White" TextWrapping="Wrap"
+                                       ToolTip="Visualização ao vivo do que o OCR e os filtros estão enxergando agora. Use para calibrar os sliders sem reiniciar o programa."/>
+                        </StackPanel>
+                    </GroupBox>
+                </Grid>
+            </TabItem>
+
+            <TabItem Header="Multiplier">
+                <Grid Margin="10">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="2*"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <StackPanel Grid.Column="0">
+                        <GroupBox Header="Parâmetros" Foreground="White">
+                            <StackPanel Margin="10">
+                                <CheckBox x:Name="MultUseTrackerCheck" Content="Usar Tracker (pode adiantar)" Foreground="White"
+                                          Checked="MultUseTrackerCheck_Changed" Unchecked="MultUseTrackerCheck_Changed"
+                                          ToolTip="Ativa um sistema de previsão/interpolação que pode adiantar o multiplicador. Aumenta fluidez, mas pode gerar imprecisão. Recomendado manter desligado para máxima fidelidade."/>
+                                <CheckBox x:Name="MultUseAiSmoothCheck" Content="Usar suavização IA (nunca acima do OCR)" Foreground="White" Margin="0,5,0,0"
+                                          Checked="MultUseAiSmoothCheck_Changed" Unchecked="MultUseAiSmoothCheck_Changed"
+                                          ToolTip="Suaviza pequenas variações do OCR para ficar mais estável. Não permite ultrapassar o valor bruto do OCR, evitando antecipação."/>
+
+                                <TextBlock Text="Max jump (fator)" Foreground="White" Margin="0,10,0,0"
+                                           ToolTip="Define o quanto o multiplicador pode aumentar proporcionalmente por frame (baseado no valor atual). Maior = acompanha subida rápida, menor = mais suave e conservador."/>
+                                <DockPanel LastChildFill="True">
+                                    <TextBlock x:Name="MultJumpFactorValue" Width="90" TextAlignment="Right" Foreground="White" Margin="10,0,0,0" DockPanel.Dock="Right"
+                                               ToolTip="Valor atual do max jump (fator)."/>
+                                    <Slider x:Name="MultJumpFactorSlider" Minimum="0.01" Maximum="0.30" ValueChanged="MultJumpFactorSlider_ValueChanged" MinWidth="420"
+                                            SmallChange="0.001" LargeChange="0.01" IsMoveToPointEnabled="True"
+                                            ToolTip="Max jump (fator): controla o limite dinâmico de avanço por frame."/>
+                                </DockPanel>
+
+                                <TextBlock Text="Max jump (mínimo)" Foreground="White" Margin="0,10,0,0"
+                                           ToolTip="Define um salto mínimo por frame para evitar sensação de travamento em valores baixos. Aumentar demais pode deixar rápido/menos fiel."/>
+                                <DockPanel LastChildFill="True">
+                                    <TextBlock x:Name="MultJumpMinValue" Width="90" TextAlignment="Right" Foreground="White" Margin="10,0,0,0" DockPanel.Dock="Right"
+                                               ToolTip="Valor atual do max jump (mínimo)."/>
+                                    <Slider x:Name="MultJumpMinSlider" Minimum="0.05" Maximum="3" ValueChanged="MultJumpMinSlider_ValueChanged" MinWidth="420"
+                                            SmallChange="0.01" LargeChange="0.1" IsMoveToPointEnabled="True"
+                                            ToolTip="Max jump (mínimo): limite inferior de avanço por frame quando o valor está baixo."/>
+                                </DockPanel>
+
+                                <TextBlock Text="Max jump (máximo)" Foreground="White" Margin="0,10,0,0"
+                                           ToolTip="Define o limite máximo absoluto de salto por frame. Evita picos irreais quando o OCR falha ou quando o jogo sobe muito rápido."/>
+                                <DockPanel LastChildFill="True">
+                                    <TextBlock x:Name="MultJumpMaxValue" Width="90" TextAlignment="Right" Foreground="White" Margin="10,0,0,0" DockPanel.Dock="Right"
+                                               ToolTip="Valor atual do max jump (máximo)."/>
+                                    <Slider x:Name="MultJumpMaxSlider" Minimum="0.30" Maximum="10" ValueChanged="MultJumpMaxSlider_ValueChanged" MinWidth="420"
+                                            SmallChange="0.05" LargeChange="0.5" IsMoveToPointEnabled="True"
+                                            ToolTip="Max jump (máximo): teto de avanço por frame, independente do valor atual."/>
+                                </DockPanel>
+
+                                <TextBlock Text="Limite por segundo (0 = desliga)" Foreground="White" Margin="0,10,0,0"
+                                           ToolTip="Controla a velocidade máxima de crescimento do multiplicador por segundo (baseado em tempo real). Útil para evitar antecipação e sincronizar com o ritmo do jogo. 0 desativa."/>
+                                <DockPanel LastChildFill="True">
+                                    <TextBlock x:Name="MultMaxPerSecValue" Width="90" TextAlignment="Right" Foreground="White" Margin="10,0,0,0" DockPanel.Dock="Right"
+                                               ToolTip="Valor atual do limite por segundo."/>
+                                    <Slider x:Name="MultMaxPerSecSlider" Minimum="0" Maximum="50" ValueChanged="MultMaxPerSecSlider_ValueChanged" MinWidth="420"
+                                            SmallChange="0.25" LargeChange="2.5" IsMoveToPointEnabled="True"
+                                            ToolTip="Limite por segundo: reduza se o multiplicador estiver adiantado; aumente se estiver atrasado. 0 = sem limite."/>
+                                </DockPanel>
+
+                                <StackPanel Orientation="Horizontal" Margin="0,12,0,0" HorizontalAlignment="Right">
+                                    <Button Content="Resetar"
+                                            Click="MultReset_Click"
+                                            Background="#d1d5db"
+                                            Foreground="Black"
+                                            FontWeight="Bold"
+                                            Width="100"
+                                            ToolTip="Restaura os valores padrão do módulo Multiplier e sobrescreve as configurações salvas."/>
+                                </StackPanel>
+                            </StackPanel>
+                        </GroupBox>
+                    </StackPanel>
+
+                    <GroupBox Grid.Column="1" Header="Ao Vivo" Foreground="White">
+                        <StackPanel Margin="10">
+                            <TextBlock x:Name="MultLiveText" Foreground="White" TextWrapping="Wrap"
+                                       ToolTip="Visualização ao vivo do multiplicador: OCR (bruto), processado e diferença (Δ). Use para calibrar sincronização e limites."/>
+                        </StackPanel>
+                    </GroupBox>
+                </Grid>
+            </TabItem>
+        </TabControl>
+    </Grid>
+</Window>
